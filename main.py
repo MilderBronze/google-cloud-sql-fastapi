@@ -10,7 +10,7 @@ url = URL.create(
     database="app_db",
 )
 
-engine = create_engine(url) # yaha pe dns lookup, tcp connection, authentication happens
+engine = create_engine(url)  # yaha pe dns lookup, tcp connection, authentication happens
 
 with engine.connect() as conn:
     print("Connected")
