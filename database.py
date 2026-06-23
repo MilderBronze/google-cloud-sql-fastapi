@@ -11,3 +11,8 @@ url = URL.create(
 )
 
 engine = create_engine(url)  # yaha pe dns lookup, tcp connection, authentication happens
+from sqlalchemy.orm import sessionmaker
+
+SessionLocal = sessionmaker(
+    bind=engine
+)
